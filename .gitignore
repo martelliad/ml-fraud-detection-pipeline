@@ -1,0 +1,27 @@
+# Большие файлы данных
+*.csv
+*.tsv
+*.parquet
+*.json
+
+# Сериализованные модели
+*.pkl
+*.joblib
+*.h5
+
+# Окружение
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Секреты
+.env
