@@ -35,16 +35,4 @@ End-to-end ML pipeline для детекции мошеннических тра
 ## Датасет
 
 [Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) — 284,807 транзакций, 30 признаков (V1-V28 PCA-преобразованные + Time, Amount).
-*Не включён в репозиторий из-за размера (>100 MB). Скачай с Kaggle.*
-
-## Запуск
-
-\`\`\`bash
-pip install pandas numpy scikit-learn imbalanced-learn optuna joblib matplotlib seaborn
-# Скачай creditcard.csv с Kaggle и положи в корень проекта
-jupyter notebook ml_pipeline.ipynb
-\`\`\`
-
-## Оценка
-
-100/100 — *"Эталонная работа. Понимание bias/variance продемонстрировано на 10/10. План мониторинга уровня мидла."*
+*Не включен в репозиторий из-за размера (>100 MB). Нужно скачать с Kaggle.*
